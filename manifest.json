@@ -1,6 +1,6 @@
 {
-  "name": "Essikado-Ketan Constituency Organiser Reporting System",
-  "short_name": "EK Organiser",
+  "name": "EKC Organizer",
+  "short_name": "EKC Organizer",
   "id": "./",
   "start_url": "./",
   "scope": "./",
@@ -20,5 +20,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "Essikado-Ketan Constituency Organiser Reporting System"
 }
